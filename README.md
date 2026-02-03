@@ -1,9 +1,7 @@
 ## Hi there 👋
 
 Here are some ideas to get you started:
-- 🔭 I’m currently working on finding a suitable job
-- 🌱 I’m currently learning flowcytometry on R
-- Cytometry In R
+I’m currently learning flowcytometry on R
 - Location: Oslo, Norway
 - My Favorite Fluorophore/Metal-Isotope: APC
 - Previous Coding Experience: I know my location pin code
