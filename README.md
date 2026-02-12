@@ -1,7 +1,6 @@
 ## Hi there 👋
 
-Here are some ideas to get you started:
-- I’m currently learning flowcytometry on R
+- I’m currently learning R to make my science learning easier
 - Location: Oslo, Norway
 - My Favorite Fluorophore/Metal-Isotope: APC
 - Previous Coding Experience: I know my location pin code
